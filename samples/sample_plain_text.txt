@@ -1,0 +1,9 @@
+My name is Arun Kumar and I live at
+25 Gandhi Street, Chennai.
+
+My date of birth is 15 June 2001.
+My email is arun@example.com.
+My mobile number is +91 9876543210.
+My employee ID is EMP1024.
+My sample PAN number is ABCDE1234F.
+Product reference: 9876543210
